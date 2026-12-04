@@ -22,5 +22,7 @@ Salida: subtotal, descuento, recargo y total a pagar, con dos decimales.
 Capturas
 
 Estado inicial
+https://github.com/rubenfamiliafebles-eng/RUBEN-Pedidos-en-la-pizzer-a-La-Toscana/blob/a4b9fe2e5c6bb07b05664e3e0ca5ab75a17684b4/Captura%20de%20pantalla%202026-12-03%20212508.png
 
+Cálculo realizado
 
