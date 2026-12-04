@@ -18,3 +18,9 @@ Para llevar: 5 % de descuento. A domicilio: recargo de RD$ 150. En el local: sin
 Total = subtotal − descuento + recargo.
 
 Salida: subtotal, descuento, recargo y total a pagar, con dos decimales.
+
+Capturas
+
+Estado inicial
+
+
