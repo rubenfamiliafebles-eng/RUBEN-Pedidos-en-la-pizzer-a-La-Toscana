@@ -26,6 +26,9 @@ namespace Pedidos_en_la_pizzería_La_Toscana
         public Form1()
         {
             InitializeComponent();
+            CrearEtiquetasResumen();
+
+           
 
             nudCantidad.Minimum = 1;
             nudCantidad.Maximum = 20;
@@ -41,6 +44,30 @@ namespace Pedidos_en_la_pizzería_La_Toscana
             btnSalir.Click += btnSalir_Click;
 
             EstadoInicial();
+        }
+        private void CrearEtiquetasResumen()
+        {
+            // Alinea los valores a la derecha de los títulos
+            lblSubtotal.Left = 130;
+            lblDescuento.Left = 130;
+            lblRecargo.Left = 130;
+
+            AgregarTitulo("lblTituloSubtotal", "Subtotal:", lblSubtotal);
+            AgregarTitulo("lblTituloDescuento", "Descuento:", lblDescuento);
+            AgregarTitulo("lblTituloRecargo", "Recargo:", lblRecargo);
+        }
+
+        private void AgregarTitulo(string nombre, string texto, Label valor)
+        {
+            Label titulo = new Label();
+            titulo.Name = nombre;
+            titulo.Text = texto;
+            titulo.AutoSize = true;
+            titulo.Font = valor.Font;
+            titulo.ForeColor = valor.ForeColor;
+            titulo.BackColor = Color.Transparent;
+            titulo.Location = new Point(15, valor.Top);
+            pnlResumen.Controls.Add(titulo);
         }
 
         private void EstadoInicial()
@@ -67,6 +94,7 @@ namespace Pedidos_en_la_pizzería_La_Toscana
             lblTotal.Text = string.Empty;
 
             grpExtras.Enabled = false;
+            pnlResumen.Visible = false;
 
             txtNombre.Focus();
         }
@@ -185,12 +213,17 @@ namespace Pedidos_en_la_pizzería_La_Toscana
 
         private void pnlEncabezado_Paint(object sender, PaintEventArgs e)
         {
-            
+
         }
 
         private void pnlResumen_Paint(object sender, PaintEventArgs e)
         {
-            
+
+        }
+
+        private void lblSubtotal_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
