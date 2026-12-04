@@ -24,6 +24,5 @@ Capturas
 Estado inicial
 https://github.com/rubenfamiliafebles-eng/RUBEN-Pedidos-en-la-pizzer-a-La-Toscana/blob/a4b9fe2e5c6bb07b05664e3e0ca5ab75a17684b4/Captura%20de%20pantalla%202026-12-03%20212508.png
 
-Cálculo realizado
-https://github.com/rubenfamiliafebles-eng/RUBEN-Pedidos-en-la-pizzer-a-La-Toscana/blob/f6f242d4e31dbe9450be2fc60335e14d8e6a14c1/Captura%20de%20pantalla%202026-12-03%20212722.png
+
 
